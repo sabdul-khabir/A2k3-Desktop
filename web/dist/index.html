@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Write pseudocode and watch it run, step by step." />
+    <title>Algorithma</title>
+    <script type="module" crossorigin src="./assets/index-C9dbOd73.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-B0dJEbK7.css">
+  </head>
+  <body>
+    <main class="app">
+      <header class="app-header">
+        <h1>Algorithma</h1>
+        <p>Authoring System (2003), ported to the web</p>
+      </header>
+
+      <section class="panel editor-panel" aria-label="Pseudocode editor">
+        <div id="editor" class="editor"></div>
+      </section>
+
+      <section class="panel canvas-panel" aria-label="Visualization">
+        <div class="canvas-scroll">
+          <canvas id="canvas" role="img" aria-label="Visualization of the program's variables"></canvas>
+        </div>
+      </section>
+
+      <section class="panel output-panel" aria-label="Output">
+        <pre id="output" class="output" role="log" aria-live="polite"></pre>
+      </section>
+
+      <div class="controls" role="toolbar" aria-label="Program controls">
+        <div class="control-row">
+          <select id="load" aria-label="Load a sample algorithm">
+            <option value="">Load…</option>
+          </select>
+          <button id="edit" type="button">Edit</button>
+          <button id="start" type="button">Start</button>
+          <button id="step" type="button">Step</button>
+          <label class="checkbox"><input id="step-mode" type="checkbox" checked /> Step Mode</label>
+          <button id="break" type="button">Break</button>
+        </div>
+        <div class="control-row">
+          <button id="generate" type="button">Generate</button>
+          <button id="tutorial" type="button">Tutorial</button>
+        </div>
+      </div>
+    </main>
+
+    <dialog id="code-dialog" class="code-dialog" aria-labelledby="code-dialog-title">
+      <form method="dialog">
+        <h2 id="code-dialog-title">Generated Code</h2>
+        <pre id="generated-code" class="generated-code" tabindex="0"></pre>
+        <div class="dialog-buttons">
+          <span id="copy-status" class="copy-status" role="status"></span>
+          <button id="copy-code" type="button">Copy</button>
+          <button value="close">Close</button>
+        </div>
+      </form>
+    </dialog>
+  </body>
+</html>
